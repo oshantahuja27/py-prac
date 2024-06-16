@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+notes.txt
+expenses.csv
+.venv/
+.DS_Store
